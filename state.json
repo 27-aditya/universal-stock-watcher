@@ -3,22 +3,22 @@
     "cached_selector": null,
     "consecutive_failures": 1,
     "error_alerted": false,
-    "last_checked": "2026-12-20T13:54:51.804325+00:00",
+    "last_checked": "2026-12-20T18:00:25.105772+00:00",
     "last_error": "llm: ConfigError: LLM_PROVIDER=anthropic but ANTHROPIC_API_KEY is not set",
     "last_llm_at": null,
     "last_notified_at": null,
     "last_status": "unknown",
-    "run_count": 295
+    "run_count": 296
   },
   "hotwheels_5pack_blinkit": {
     "cached_selector": null,
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "error_alerted": false,
-    "last_checked": "2026-12-20T13:54:32.046942+00:00",
-    "last_error": "llm: ConfigError: LLM_PROVIDER=anthropic but ANTHROPIC_API_KEY is not set",
+    "last_checked": "2026-12-20T17:59:58.529842+00:00",
+    "last_error": null,
     "last_llm_at": null,
     "last_notified_at": null,
     "last_status": "out_of_stock",
-    "run_count": 295
+    "run_count": 296
   }
 }
